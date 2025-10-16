@@ -24,15 +24,17 @@
 
 **CIRCUIT DIAGRAM:**
 
+https://drive.google.com/file/d/1_uoz1XltsJ58hmOGlDV1f8MBHdOW2AA5/view?usp=sharing
 
 
+**TABULATION/CALCULATION:**
+
+https://drive.google.com/file/d/1rtv8xX-N3tiAlx2Z2tr97ws80Ep14DtN/view?usp=sharing
 
 
+**MARK SPLITUP:**
 
-
-
-
-
+https://drive.google.com/file/d/1-De-FN6Xw5jJIjM8nRB5-O2B0uqX7gV6/view?usp=sharing
 
 
 **PROCEDURE:**
