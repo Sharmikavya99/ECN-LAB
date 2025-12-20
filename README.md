@@ -24,17 +24,13 @@
 
 **CIRCUIT DIAGRAM:**
 
+![Circuit Digram ](https://github.com/user-attachments/assets/187a925e-3c80-4c3b-a48f-2f7457ccf238)
 
-
-
-
-
-
-
-
-
-
-
+**TABULAR COLUMN:**
+![Tabular Colunm](https://github.com/user-attachments/assets/fc35fd70-dcd4-4dae-8e0a-e0e2b39e1c13)
+**CALCULATION:**
+![Calculation 1](https://github.com/user-attachments/assets/d09af488-fd38-4bf9-b29f-cc2c18480f0a)
+![Calculation 2](https://github.com/user-attachments/assets/20b7a238-2428-4d42-a7ad-9041f8140d6b)
 **PROCEDURE:**
 
  *1.Give connections as per the circuit diagram.*
@@ -48,6 +44,8 @@
  *5.Reduce the RPS to its minimum value and switch OFF the supply.*
   
  *6.Using the tabulated values, verify Kirchoff’s laws practically, and verify it theoretically.*
+ ![Marks split up](https://github.com/user-attachments/assets/8b1ce2a8-0f7d-4d82-aa06-023fcb94b881)
+
 
 **RESULT:**
 
