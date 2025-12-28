@@ -23,6 +23,9 @@
 *Kirchhoff’s Voltage Law (KVL) states that, ‘in an electric network, the algebraic sum of voltages in a closed path is zero’. Since potential at a point is a single value, the sum of all potential drops must be equal when traversing a closed path and coming back to the same point*
 
 **CIRCUIT DIAGRAM:**
+<img width="1600" height="1200" alt="image" src="https://github.com/user-attachments/assets/7acdc957-e890-4aa6-b10d-6b81581cd789" />
+<img width="1200" height="1600" alt="image" src="https://github.com/user-attachments/assets/f9fe00a4-c786-440c-8c58-84cc6b0f8f1c" />
+<img width="1200" height="1600" alt="image" src="https://github.com/user-attachments/assets/5adc1c0e-7b95-4e48-a75d-fceac7022849" />
 
 
 
@@ -50,6 +53,7 @@
  *6.Using the tabulated values, verify Kirchoff’s laws practically, and verify it theoretically.*
 
 **RESULT:**
+<img width="1200" height="1600" alt="image" src="https://github.com/user-attachments/assets/41ae0a3d-5fba-4038-9ff6-da3c51f6fd2c" />
 
 *ThusKirchoff’s Current Law and Kirchoff’s Voltage law are verified practically and theoretically.*
 
