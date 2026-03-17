@@ -24,13 +24,17 @@
 
 **CIRCUIT DIAGRAM:**
 
+<img width="1352" height="1239" alt="image" src="https://github.com/user-attachments/assets/ca3c5d0e-cdd7-4831-b023-40e2a7091305" />
 
 
+**TABULATION**
+<img width="1536" height="1002" alt="image" src="https://github.com/user-attachments/assets/9a1779d8-2258-4163-8b89-6509bcf684c3" />
 
+**THEORETICAL CALCULATION**
+<img width="1110" height="1600" alt="image" src="https://github.com/user-attachments/assets/ed89693e-397a-410e-8787-3d32715ac64a" />
 
-
-
-
+**MARKS SPLIT UP**
+<img width="1600" height="1200" alt="image" src="https://github.com/user-attachments/assets/1ec15a7b-8014-4611-9b18-da76a5d111c9" />
 
 
 
