@@ -24,15 +24,7 @@
 
 **CIRCUIT DIAGRAM:**
 
-
-
-
-
-
-
-
-
-
+<img width="2160" height="3185" alt="image" src="https://github.com/user-attachments/assets/3e4a80d0-2a53-4bef-9bd2-029f235250e3" />
 
 
 **PROCEDURE:**
